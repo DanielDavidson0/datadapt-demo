@@ -1,5 +1,5 @@
-/* Familjen Grotesk (SIL Open Font Licence, see fonts/OFL.txt), hosted with the site so no visitor data goes to Google */
-@font-face{font-family:"Familjen Grotesk";src:url("fonts/FamiljenGrotesk.woff2") format("woff2");font-weight:400 700;font-style:normal;font-display:block}
+/* Familjen Grotesk (SIL Open Font Licence, see OFL.txt), hosted with the site so no visitor data goes to Google */
+@font-face{font-family:"Familjen Grotesk";src:url("FamiljenGrotesk.woff2") format("woff2");font-weight:400 700;font-style:normal;font-display:block}
 :root{--bg:#030305;--tx:#EDEEF2;--mu:#9A9EAB;--line:rgba(255,255,255,.1);--green:#22B07D;--max:1120px}
 *{box-sizing:border-box}
 html{background:var(--bg);scrollbar-gutter:stable;color-scheme:dark}
