@@ -481,3 +481,6 @@ h1,.lead,.services-lead,.cta h2,.cta p,.statement,details p,.offer dd,.step-note
 /* ==== v043: keyboard focus ring (only when tabbing, not on mouse clicks) ==== */
 a:focus-visible,button:focus-visible,select:focus-visible,summary:focus-visible,input[type=checkbox]:focus-visible,[tabindex]:focus-visible{outline:1.5px solid var(--green);outline-offset:3px;border-radius:5px}
 a:focus:not(:focus-visible),button:focus:not(:focus-visible){outline:none}
+
+/* v045: space between the two Hosted-by-us options when stacked on phones */
+@media (max-width:560px){.way-split{gap:22px}}
